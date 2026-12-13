@@ -1,0 +1,24 @@
+{
+  "core": {
+    "repository": "https://github.com/mod-playerbots/azerothcore-wotlk.git",
+    "branch": "Playerbot",
+    "commit": "e7e2e288e7d9ec30e2dfe6f417178a95986fcbb2"
+  },
+  "playerbots": {
+    "repository": "https://github.com/mod-playerbots/mod-playerbots.git",
+    "branch": "master",
+    "commit": "405f81196161017eebae3ee7a612d786a3ed2a9d"
+  },
+  "vcpkg": {
+    "repository": "https://github.com/microsoft/vcpkg.git",
+    "commit": "99aeb3ff0978ab22d0e5c6b199faacb06bd5e25b",
+    "triplet": "x64-windows-static-md",
+    "packages": [
+      "boost-filesystem", "boost-program-options", "boost-iostreams",
+      "boost-regex", "boost-thread", "boost-asio", "boost-dll",
+      "boost-functional", "boost-heap", "boost-process", "boost-stacktrace"
+    ],
+    "dynamicPackages": ["openssl"],
+    "dynamicTriplet": "x64-windows"
+  }
+}
